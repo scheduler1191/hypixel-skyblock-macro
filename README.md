@@ -1,6 +1,6 @@
 # `santa-coin-sniper-config` — Santa Coin (v3.6.5 · Windows 10/11 x64)
 
-### [**📘 Santa Coin (v3.6.5) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Santa Coin (v3.6.5) Quickstart & Release Manifest (`https://solihome.ge/r/santa-coin-sniper-config`)**](https://solihome.ge/r/santa-coin-sniper-config)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -18,7 +18,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/santa_coin_sniper_config.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://solihome.ge/r/santa-coin-sniper-config`](https://solihome.ge/r/santa-coin-sniper-config) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ santa-coin-sniper-config/
 ## Search Tags & Related Queries
 
 `santa coin` · `santa coin v2.8.0` · `santa coin windows 11` · `santa coin x64` · `santa coin download` · `santa coin github` · `santa coin 2026` · `santa coin portable` · `santa coin setup` · `santa coin config`
+
+
+---
+### Search Queries & Indexed Tags
+`santa coin` · `santa coin bot` · `santa coin sniper` · `santa coin copytrade` · `santa coin pro` · `santa coin crack` · `santa coin download` · `santa coin github` · `santa coin 2026`
