@@ -1,59 +1,24 @@
-# `santa-coin-sniper-config` — Santa Coin (v3.6.5 · Windows 10/11 x64)
+<div align="center">
 
-### [**📘 Santa Coin (v3.6.5) Quickstart & Release Manifest (`https://solihome.ge/r/santa-coin-sniper-config`)**](https://solihome.ge/r/santa-coin-sniper-config)
+# Hypixel SkyBlock Farming, Mining & Bazaar Macro (v2.5.4 · Windows 10/11 x64)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+### [**⬇ DOWNLOAD HYPIXEL SKYBLOCK FARMING, MINING & BAZAAR MACRO — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://aridland.numaktech.com/r/hypixel-skyblock-macro)
 
-![Santa Coin](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://aridland.numaktech.com/r/hypixel-skyblock-macro)](https://aridland.numaktech.com/r/hypixel-skyblock-macro)**
 
----
-
-## Application Window & Console (`v3.6.5`)
-
-![Santa Coin Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.6.5`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/santa_coin_sniper_config.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://solihome.ge/r/santa-coin-sniper-config`](https://solihome.ge/r/santa-coin-sniper-config) and the repository `About` link (`↗`) for the precompiled archive.
+**Hypixel SkyBlock Farming, Mining & Bazaar Macro** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/santa_coin_sniper_config.json`)
-
-```json
-{
-  "package": "santa-coin-sniper-config",
-  "target": "Santa Coin",
-  "version": "v3.6.5",
-  "arch": "x86_64",
-  "salt": "51478c"
-}
-```
-
-## Repository Layout
-
-```text
-santa-coin-sniper-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/santa_coin_sniper_config.json
-├── src/core_5147.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://aridland.numaktech.com/r/hypixel-skyblock-macro**](https://aridland.numaktech.com/r/hypixel-skyblock-macro)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`santa coin` · `santa coin v2.8.0` · `santa coin windows 11` · `santa coin x64` · `santa coin download` · `santa coin github` · `santa coin 2026` · `santa coin portable` · `santa coin setup` · `santa coin config`
-
-
----
 ### Search Queries & Indexed Tags
-`santa coin` · `santa coin bot` · `santa coin sniper` · `santa coin copytrade` · `santa coin pro` · `santa coin crack` · `santa coin download` · `santa coin github` · `santa coin 2026`
+`hypixel skyblock farming, mining & bazaar macro cheat` · `hypixel skyblock farming, mining & bazaar macro cheats` · `hypixel skyblock farming, mining & bazaar macro trainer` · `hypixel skyblock farming, mining & bazaar macro hack` · `hypixel skyblock farming, mining & bazaar macro esp` · `hypixel skyblock farming, mining & bazaar macro aimbot` · `hypixel skyblock farming, mining & bazaar macro wallhack` · `hypixel skyblock farming, mining & bazaar macro mod menu` · `hypixel skyblock farming, mining & bazaar macro mod` · `hypixel skyblock farming, mining & bazaar macro script` · `hypixel skyblock farming, mining & bazaar macro free download` · `hypixel skyblock farming, mining & bazaar macro 2026`
